@@ -1,0 +1,9 @@
+  senha '123456'               → ruído a6bcbaa8  0,17 s
+  senha 'hashcat'              → ABRIU (VERA)  0,16 s
+
+Cada tentativa custou 0,16 s num núcleo deste computador (500 mil rodadas).
+Quanto levaria para testar TODAS as senhas, neste ritmo (uma placa de vídeo é bem mais rápida):
+  6 dígitos                              1,9 dias
+  8 letras minúsculas                    1.089,6 anos
+  frase de 5 palavras (lista de 7.776)   148.340.524.126,0 anos
+Senha curta ou repetida cai. O cofre é tão forte quanto a senha.

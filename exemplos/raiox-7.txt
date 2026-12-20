@@ -1,0 +1,70 @@
+# Raio-x de conferência dos 7 (rodado em 20/12/2026, clones rasos do ramo principal)
+# python3 -m kit conferivel <pasta>  — mede se dá para CONFERIR o código, não se é seguro
+
+VeraCrypt: 10 de 10 (mede se dá para conferir, não se é seguro)
+  [+2] código de verdade: 782 arquivos de programa
+  [+1] licença aberta: Apache-2.0
+  [+1] testes: 51 arquivos
+  [+1] testes automáticos a cada mudança (CI): 4 fluxos
+  [+1] canal para relatar falha de segurança: sim
+  [+1] auditoria externa citada: sim
+  [+1] versão assinada citada: sim
+  [+1] build reproduzível citado: sim
+  [+1] sem SDK de telemetria
+
+mullvadvpn-app: 10 de 10 (mede se dá para conferir, não se é seguro)
+  [+2] código de verdade: 5199 arquivos de programa
+  [+1] licença aberta: GPL
+  [+1] testes: 521 arquivos
+  [+1] testes automáticos a cada mudança (CI): 61 fluxos
+  [+1] canal para relatar falha de segurança: sim
+  [+1] auditoria externa citada: sim
+  [+1] versão assinada citada: sim
+  [+1] build reproduzível citado: sim
+  [+1] sem SDK de telemetria
+
+onionshare: 9 de 10 (mede se dá para conferir, não se é seguro)
+  [+2] código de verdade: 108 arquivos de programa
+  [+1] licença aberta: GPL
+  [+1] testes: 32 arquivos
+  [+1] testes automáticos a cada mudança (CI): 3 fluxos
+  [+1] canal para relatar falha de segurança: sim
+  [ 0] auditoria externa citada: não achei no repositório
+  [+1] versão assinada citada: sim
+  [+1] build reproduzível citado: sim
+  [+1] sem SDK de telemetria
+
+Signal-Android: 8 de 10 (mede se dá para conferir, não se é seguro)
+  [+2] código de verdade: 7102 arquivos de programa
+  [+1] licença aberta: AGPL
+  [+1] testes: 1188 arquivos
+  [+1] testes automáticos a cada mudança (CI): 6 fluxos
+  [+1] canal para relatar falha de segurança: sim
+  [ 0] auditoria externa citada: não achei no repositório
+  [ 0] versão assinada citada: não achei no repositório
+  [+1] build reproduzível citado: sim
+  [+1] sem SDK de telemetria
+
+tor: 8 de 10 (mede se dá para conferir, não se é seguro)
+  [+2] código de verdade: 1332 arquivos de programa
+  [+1] licença aberta: BSD
+  [+1] testes: 238 arquivos
+  [+1] testes automáticos a cada mudança (CI): 1 fluxos
+  [ 0] canal para relatar falha de segurança: não achei no repositório
+  [ 0] auditoria externa citada: não achei no repositório
+  [+1] versão assinada citada: sim
+  [+1] build reproduzível citado: sim
+  [+1] sem SDK de telemetria
+
+mvt: 7 de 10 (mede se dá para conferir, não se é seguro)
+  [+2] código de verdade: 253 arquivos de programa
+  [+1] licença aberta: MVT License
+  [+1] testes: 97 arquivos
+  [+1] testes automáticos a cada mudança (CI): 7 fluxos
+  [+1] canal para relatar falha de segurança: sim
+  [ 0] auditoria externa citada: não achei no repositório
+  [ 0] versão assinada citada: não achei no repositório
+  [ 0] build reproduzível citado: não achei no repositório
+  [+1] sem SDK de telemetria
+
+GrapheneOS: não se aplica a um repositório só (o sistema tem ~190 repositórios; o platform_manifest só lista os outros).

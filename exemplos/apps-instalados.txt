@@ -1,0 +1,3 @@
+com.whatsapp
+com.android.chrome
+update-check.example-telemetry.net

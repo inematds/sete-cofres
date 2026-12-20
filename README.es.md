@@ -1,0 +1,113 @@
+# sete-cofres — los 7 repositorios de GitHub que el FBI quisiera poder prohibir
+
+[PT](README.md) · **ES** · [EN](README.en.md) · Guía: https://inematds.github.io/sete-cofres/guia/
+
+El propio FBI tiene una tabla de lo que puede obtener de cada aplicación de mensajería. En la columna
+de Signal solo aparecen dos datos: la fecha de registro y la de la última conexión. El Departamento
+de Justicia de EE. UU. llama a este tipo de protección «cifrado a prueba de órdenes judiciales».
+Este proyecto reúne los **7 proyectos de código abierto de GitHub** que más le complican el trabajo
+a quien quiere acceder a tus archivos, tus mensajes o tu celular. Explica cómo funciona cada uno,
+cuáles son sus límites reales y qué puede entregar la empresa cuando la policía se lo pide.
+También incluye un kit para que puedas comprobar parte de esto en tu computadora.
+
+> No encontramos ningún registro de que el FBI le haya pedido a GitHub que retire alguno de estos
+> proyectos. «Quisiera poder prohibir» es nuestra interpretación. En diciembre de 2024, el propio FBI
+> y la CISA recomendaron a los estadounidenses usar aplicaciones de mensajería cifrada tras la
+> intrusión de Salt Typhoon en las operadoras.
+
+Este material es educativo y sirve para proteger **tus** datos en situaciones como la pérdida de
+una laptop, el robo de un celular, la instalación de software espía por alguien cercano, la protección
+de una fuente periodística o el secreto profesional de un abogado. Úsalo solo en dispositivos
+propios o con autorización.
+
+## Los 7
+
+| # | Proyecto | Qué protege | El límite real | Cuando la policía lo pide |
+|---|---|---|---|---|
+| 7 | [MVT](https://github.com/mvt-project/mvt) (Amnistía Internacional) | busca indicios de software espía (Pegasus, Predator, stalkerware) en una copia de seguridad de tu celular | un resultado limpio solo quiere decir que no apareció nada **conocido** | no hay ninguna empresa de por medio, se ejecuta en tu computadora |
+| 6 | [Mullvad VPN](https://github.com/mullvad/mullvadvpn-app) | oculta al proveedor de Internet y a la red Wi-Fi pública los sitios que visitas. La cuenta es solo un número, sin correo electrónico | una VPN **no** te da anonimato. Pasas a confiar en el proveedor de la VPN | 18/04/2023: la policía sueca llegó con una orden judicial y se fue sin datos de clientes (según Mullvad) |
+| 5 | [OnionShare](https://github.com/onionshare/onionshare) | envía archivos directamente desde tu computadora por la red Tor, sin un servidor intermediario | cualquiera que tenga la dirección puede abrir el enlace. La computadora debe seguir encendida hasta que la otra persona descargue el archivo | no hay un servidor de terceros que pueda recibir la orden |
+| 4 | [VeraCrypt](https://github.com/veracrypt/VeraCrypt) | bóveda cifrada para archivos o discos. El volumen no tiene firma y parece ruido | no compensa una contraseña corta o reutilizada | no guarda una copia de la clave (BitLocker puede guardarla en la cuenta de Microsoft) |
+| 3 | [Tor](https://gitlab.torproject.org/tpo/core/tor) | usa 3 nodos de retransmisión operados por voluntarios. Cada uno solo conoce los nodos adyacentes | protege la ruta, pero los extremos quedan expuestos (caso Playpen, 2015: el FBI entró por el navegador) | ningún nodo sabe al mismo tiempo quién eres y adónde vas |
+| 2 | [GrapheneOS](https://github.com/GrapheneOS) | Android reforzado: se reinicia automáticamente tras 18 h de bloqueo, el USB solo permite cargar con la pantalla bloqueada y la contraseña de coacción borra todo | si el celular ya está desbloqueado, queda expuesto. Actualmente, solo los Pixel tienen soporte oficial | las matrices filtradas de Cellebrite (2024–2025) muestran que un Pixel con GrapheneOS actualizado queda fuera de su alcance |
+| 1 | [Signal](https://github.com/signalapp) | mensajes, contactos y grupos cifrados de extremo a extremo | un celular ya infectado queda expuesto y quien recibe el mensaje puede tomar una captura de pantalla | 2016, Virginia: solo entregó la fecha de registro y la de la última conexión |
+
+**El código detrás de uno de ellos resistió al FBI durante 12 meses.** En julio de 2008, la Policía
+Federal de Brasil incautó 5 discos duros del banquero Daniel Dantas (Operación Satiagraha), cifrados
+con **TrueCrypt**, el programa que dio origen a VeraCrypt. El Instituto Nacional de Criminalística
+intentó abrirlos durante unos 5 meses y el FBI durante unos 12. Los discos fueron devueltos en abril
+de 2010 sin que pudieran abrirlos. La resistencia se debió a la contraseña.
+
+**Y al revés:** el FBI operó en secreto un celular «cifrado», ANOM. Más de 12 mil dispositivos,
+más de 300 grupos delictivos y más de 100 países (Departamento de Justicia). 27 millones de mensajes
+(Europol). Nadie de fuera podía leer el código. Los 7 proyectos de esta lista tienen el código
+abierto para quien quiera leerlo.
+
+Las fuentes de cada dato están en [FONTES.md](FONTES.md). En [ANALISE.md](ANALISE.md) explicamos
+cómo funciona cada proyecto e indicamos qué archivo del código consultamos para comprobarlo.
+
+## Lo que ejecutamos y lo que leímos
+
+- **Ejecutamos el kit.** El kit abrió el encabezado de un volumen público de prueba de VeraCrypt
+  (del proyecto hashcat, con la contraseña `hashcat`). Con la contraseña incorrecta obtuvimos ruido.
+  Con la correcta obtuvimos `VERA`. Cada intento tomó 0,16 s en un núcleo. Descargamos las
+  **20 listas públicas** que usa MVT y contamos **11.645 indicadores** (1.549 de Pegasus y 6.086 de
+  stalkerware). También revisamos el código de los repositorios clonados el 20/12/2026.
+- **Leímos el código y la documentación** de Mullvad, OnionShare, Tor y Signal. Para GrapheneOS,
+  que requiere un Pixel, leímos la documentación.
+- **No afirmamos** que alguno de ellos sea «seguro» o «anónimo». Cada uno cubre riesgos concretos.
+  La columna de límites indica qué queda expuesto.
+
+## Una cosa para hacer esta semana
+
+Si tu laptop con Windows usa BitLocker, entra en **aka.ms/myrecoverykey**, inicia sesión y comprueba
+si Microsoft guarda tu clave de recuperación. En enero de 2026, la prensa (Forbes, TechCrunch)
+informó que Microsoft le entregó al FBI las claves de 3 laptops en un caso en Guam.
+
+## El kit (solo Python, sin instalaciones ni montajes)
+
+```bash
+git clone https://github.com/inematds/sete-cofres && cd sete-cofres
+pip install cryptography            # solo para el comando vera
+python3 -m kit lista                # los 7: qué protegen, sus límites y qué entregan
+python3 -m kit escolher notebook    # o: espiao, conversa, arquivo, wifi, celular, fonte
+python3 -m kit ruido exemplos/volume-teste.vc exemplos/notas.zip
+python3 -m kit vera exemplos/volume-teste.vc --senha 123456 --senha hashcat
+python3 -m kit espiao baixar listas && python3 -m kit espiao contar listas
+python3 -m kit espiao conferir listas meus-apps.txt
+python3 -m kit conferivel <pasta-de-um-repositorio>
+python3 -m unittest                 # 30 pruebas
+```
+
+| Comando | Qué hace |
+|---|---|
+| `lista` | muestra los 7, qué protege cada uno, sus límites y qué entregan cuando la policía lo pide |
+| `escolher <situação>` | indica cuál usar en tu caso y cómo empezar |
+| `ruido` | ¿el archivo delata su formato (ZIP, PDF, BitLocker…) o parece ruido? (entropía de 0 a 8) |
+| `vera` | abre el encabezado de un volumen VeraCrypt según la especificación (SHA-512 + AES) y mide cuánto tarda cada intento con una contraseña |
+| `espiao` | descarga, cuenta y comprueba las listas públicas de software espía que usa MVT (no reemplaza a MVT) |
+| `conferivel` | califica de 0 a 10 qué tan fácil es **verificar** el código (licencia, pruebas, CI, auditoría, versión firmada, build reproducible, telemetría) |
+
+La revisión del 20/12/2026 ([exemplos/raiox-7.txt](exemplos/raiox-7.txt)) dio estos resultados:
+VeraCrypt 10, Mullvad 10, OnionShare 9, Signal 8, Tor 8 y MVT 7. GrapheneOS quedó fuera porque
+abarca unos 190 repositorios. La puntuación mide qué tan fácil es verificar el código.
+
+## El proceso, de principio a fin
+
+| # | Paso | Comando | Quién |
+|---|---|---|---|
+| 1 | Elegir según tu situación | `python3 -m kit escolher <situação>` | 🧠 tú |
+| 2 | Revisar el código antes de instalar | `git clone --depth 1 <repo> && python3 -m kit conferivel <pasta>` | ⚙️ kit |
+| 3 | Descargar solo del sitio oficial y verificar la firma de la versión | página de descarga de cada proyecto | 🧠 tú |
+| 4 | Ver por qué la contraseña es decisiva en VeraCrypt | `python3 -m kit vera exemplos/volume-teste.vc --senha …` | ⚙️ kit |
+| 5 | Revisar las listas de software espía (y usar MVT si hay sospechas) | `python3 -m kit espiao baixar listas && … conferir listas arquivo.txt` | ⚙️ kit |
+| 6 | Hacer la tarea de la semana (BitLocker) | aka.ms/myrecoverykey | 🧠 tú |
+| 7 | Pedirle a tu IA que explique un proyecto a partir del código | pega la solicitud de la sección «Pregúntale a tu IA» de la guía | 🤖 tu IA |
+
+El manual de construcción (de la carpeta vacía al kit) está en [PLAYBOOK.md](PLAYBOOK.md).
+
+## Licencia
+
+El kit tiene licencia MIT. El archivo `exemplos/volume-teste.vc` es el volumen público de prueba
+de hashcat (contraseña `hashcat`) y se usa únicamente para verificar la especificación.
+Los 7 proyectos tienen sus propias licencias.

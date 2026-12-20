@@ -1,0 +1,24 @@
+20 listas. 11.645 indicadores
+
+Por campanha:
+    6086  Stalkerware Indicators of Compromise
+    2187  Surveillance campaign linked to mercenary spyware company
+    1549  NSO Group Pegasus Indicators of Compromise
+     583  Predator Spyware Indicators of Compromise
+     215  Coruna Indicators of Compromise
+     175  Wintego Helios Indicators of Compromise
+     167  Quadream KingSpawn Indicators of Compromise
+     162  BTMOB Indicators of Compromise
+     125  Candiru DevilsTongue Indicators of Compromise
+     112  Operation Triangulation Indicators of Compromise
+
+Por tipo:
+    6699  domínio
+    3526  arquivo
+    1190  app
+      85  processo
+      74  endereço IP
+      65  e-mail
+       3  android-property
+       2  endereço web
+       1  perfil de configuração
