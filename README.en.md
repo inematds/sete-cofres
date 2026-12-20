@@ -1,6 +1,23 @@
 # sete-cofres — the 7 GitHub repositories the FBI wishes it could ban
 
-[PT](README.md) · **EN** · [ES](README.es.md) · Guide: https://inematds.github.io/sete-cofres/guia/
+[![Seven Vaults — 7 GitHub repositories the FBI wishes it could ban](guia/assets/banner-en.jpg)](https://inematds.github.io/sete-cofres/guia/en/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## What it is
+
+If your laptop goes missing, your phone gets stolen, or someone close to you installs spyware, you want
+your data to stay locked. This free guide brings together the 7 open-source GitHub projects that make
+it hardest for someone to get in. For each one, it explains what it protects, where its limits are, and
+what the company hands over when the police ask. It also tells you which one to use in your situation
+and how to get started, and includes a Python kit that checks some of these protections on your computer
+without installing anything. You can read the guide as is. To run the kit, you need Python 3.
+
+## 📖 User guide
+
+Full guide (landing page + step-by-step instructions): **https://inematds.github.io/sete-cofres/guia/en/**
+
+---
 
 The FBI itself has a table showing what it can get from each messaging app. The Signal column has
 just two entries: the date the account was registered and the date it last connected. The U.S.

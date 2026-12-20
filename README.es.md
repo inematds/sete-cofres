@@ -1,6 +1,24 @@
 # sete-cofres — los 7 repositorios de GitHub que el FBI quisiera poder prohibir
 
-[PT](README.md) · **ES** · [EN](README.en.md) · Guía: https://inematds.github.io/sete-cofres/guia/
+[![Siete bóvedas — 7 repositorios de GitHub que el FBI quisiera poder prohibir](guia/assets/banner-es.jpg)](https://inematds.github.io/sete-cofres/guia/es/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## Qué es
+
+Si tu laptop se pierde, te roban el celular o alguien cercano a ti instala un programa espía, quieres
+que tus datos sigan bajo llave. Esta guía gratuita reúne los 7 proyectos de código abierto de GitHub
+que más le dificultan el acceso a quien intenta entrar. De cada uno, explica qué protege, hasta dónde
+llega su protección y qué entrega la empresa cuando la policía se lo pide. También te dice cuál usar
+en tu situación y cómo dar el primer paso, e incluye un kit en Python que comprueba algunas de estas
+protecciones en tu computadora sin instalar nada. Para leer la guía no necesitas nada. Para usar el
+kit, necesitas Python 3.
+
+## 📖 Guía de uso
+
+Guía completa (página de inicio + instrucciones paso a paso): **https://inematds.github.io/sete-cofres/guia/es/**
+
+---
 
 El propio FBI tiene una tabla de lo que puede obtener de cada aplicación de mensajería. En la columna
 de Signal solo aparecen dos datos: la fecha de registro y la de la última conexión. El Departamento
