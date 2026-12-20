@@ -615,7 +615,7 @@ pre.saida{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--
 <h3>The commands, in plain English</h3>
 <ul class="lista sim cmds">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong><code>python3 -m kit lista</code></strong><span>lists all 7 tools, what they protect, their limits, and what they hand over to police</span></div></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong><code>python3 -m kit escolher notebook</code></strong><span>recommends a tool for your situation and gives you a first step (other options: espiao, conversa, arquivo, wifi, celular, fonte)</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong><code>python3 -m kit escolher notebook</code></strong><span>recommends a tool for your situation and gives you a first step (other options: espiao (spyware), conversa (chat), arquivo (file), wifi, celular (phone), fonte (source))</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong><code>python3 -m kit ruido &lt;arquivo&gt;</code></strong><span>checks whether the file gives away its format (ZIP, PDF, BitLocker) or looks like noise</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong><code>python3 -m kit vera &lt;volume&gt; --senha …</code></strong><span>opens a VeraCrypt volume header and measures how long each password attempt takes</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong><code>python3 -m kit espiao baixar listas</code></strong><span>downloads and checks the public lists of spyware indicators MVT uses (you still need MVT)</span></div></li>
@@ -741,7 +741,7 @@ que o celular está limpo: espião novo não está em lista.</pre>
 <div class="bloco">
 <h3>What you need</h3>
 <ul class="lista sim">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>The right device for each tool.</strong><span>VeraCrypt, OnionShare, Mullvad, and Tor Browser work on computers, phones, or both, depending on the tool. GrapheneOS currently requires a Pixel. Motorola support is on the way.</span></div></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>The right device for each tool.</strong><span>Check each project’s official site to see which devices it runs on. GrapheneOS currently requires a Pixel. Motorola support is on the way.</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>A long password you can remember.</strong><span>Use a 5-word phrase just for your vault. That is what holds the vault shut.</span></div></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Python 3 for the kit.</strong><span>Only the vera command needs the cryptography package. The kit ran on Linux with Python 3.12 on December 20, 2026. All 30 tests passed.</span></div></li>
 </ul>
@@ -784,7 +784,7 @@ que o celular está limpo: espião novo não está em lista.</pre>
 
 <section id="video" data-gv-secao hidden><div class="wrap">
 <p class="kicker">Videos</p>
-<h2>See the project in action</h2>
+<h2>See the project on video</h2>
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 
@@ -810,7 +810,7 @@ que o celular está limpo: espião novo não está em lista.</pre>
 <p class="kicker">Questions</p>
 <h2>Questions before you start</h2>
 <div class="faq">
-<details><summary>Do I need to be an expert?</summary><p>No. This page and your AI can help you pick a tool and take the first step. Signal, Mullvad, OnionShare, and Tor Browser are apps you can click through. VeraCrypt just asks for a password and how big you want your vault to be. MVT runs from the command line, and GrapheneOS requires a Pixel. Ask your AI for help with those two.</p></details>
+<details><summary>Do I need to be an expert?</summary><p>No. This page and your AI can help you pick a tool and take the first step. For each one, the guide gives you the first step. MVT runs from the command line, and GrapheneOS requires a Pixel. Ask your AI for help with those two.</p></details>
 <details><summary>Is this for evading the police?</summary><p>No. This guide is about protecting your data. That could mean keeping your files locked if you lose your laptop or someone steals your phone, dealing with spyware installed by someone close to you, protecting a journalist’s source, or keeping a lawyer’s communications confidential. Use these tools only on devices you own or have permission to use.</p></details>
 <details><summary>Did you test all 7?</summary><p>No. We ran the VeraCrypt header check, counted the entries in the MVT lists, and ran the repository scan. For Mullvad, OnionShare, Tor, and Signal, we read the code and documentation. For GrapheneOS, we read only the documentation.</p></details>
 <details><summary>Does a VPN hide who I am?</summary><p>No. It hides the sites you visit from your internet provider and the Wi-Fi network you’re on. You’re trusting the VPN company with that information instead. Logins and cookies can still identify you.</p></details>
