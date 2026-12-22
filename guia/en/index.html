@@ -176,6 +176,11 @@
   .questao:first-of-type{border-top:none;padding-top:0}
   .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
   .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .camadas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+  .camada-n{font:600 .78rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:6px}
+  .camadas-t{font-size:1.25rem;font-weight:800;margin:40px 0 4px}
+  @media (max-width:900px){.camadas{grid-template-columns:1fr 1fr}}
+  @media (max-width:480px){.camadas{grid-template-columns:1fr}}
   .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
   .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
   .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
@@ -348,7 +353,7 @@ pre.saida{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Sections"><a href="#jeitos">All 7</a><a href="#kit">The kit</a><a href="#importantes">Questions</a><a href="#comecar">Ask the AI</a><a href="#prova">Measured</a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">All 7</a><a href="#camadas">Layers</a><a href="#kit">The kit</a><a href="#importantes">Questions</a><a href="#comecar">Ask the AI</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
 </div></div>
 
@@ -604,6 +609,49 @@ pre.saida{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--
 </tbody>
 </table>
 </div>
+</div></section>
+
+<section id="camadas"><div class="wrap">
+<p class="kicker">All seven together</p>
+<h2>No single project covers everything: four layers, seven pieces</h2>
+<p class="sub">Each project closes a gap in one layer. Together, they cover your data along the way, from the file itself to the device you use to open it.</p>
+<div class="camadas">
+<div class="bloco"><p class="camada-n">Data</p><h3>VeraCrypt · OnionShare</h3><p>Your files in storage (the vault) and on the move (direct transfer without a cloud service).</p></div>
+<div class="bloco"><p class="camada-n">Communication</p><h3>Signal</h3><p>Your chats and calls use end-to-end encryption, with minimal data about who talks to whom.</p></div>
+<div class="bloco"><p class="camada-n">Internet</p><h3>Mullvad · Tor</h3><p>Who can see where you browse? Your internet provider, the café Wi-Fi network, and the site you visit.</p></div>
+<div class="bloco"><p class="camada-n">Devices</p><h3>GrapheneOS · MVT</h3><p>Your phone gives you access to everything. If someone compromises it, they can put the other layers at risk too.</p></div>
+</div>
+
+<h3 class="camadas-t">Where to start if you run servers and AI agents</h3>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Priority</th><th>Project</th><th>What to use it for</th></tr></thead>
+<tbody>
+<tr><th>High</th><td>VeraCrypt</td><td>encrypt your backups, code, and intellectual property with a key only you hold</td></tr>
+<tr><th>High</th><td>MVT</td><td>look for signs of known spyware on the phones you use to approve actions and control your systems</td></tr>
+<tr><th>Medium</th><td>Signal</td><td>share sensitive information, such as access details and decisions, outside email and your regular chat apps</td></tr>
+<tr><th>Medium</th><td>OnionShare</td><td>send confidential files without going through a cloud service</td></tr>
+<tr><th>Medium</th><td>GrapheneOS</td><td>dedicate a phone to managing your infrastructure (requires a compatible Pixel)</td></tr>
+<tr><th>Low</th><td>Mullvad</td><td>improve your connection privacy (paid service with no guarantee of anonymity)</td></tr>
+<tr><th>Low</th><td>Tor</td><td>browse more privately (slower, and some sites block access)</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="duas">
+<div class="bloco">
+<h3>A digital security caretaker</h3>
+<p>When you give AI agents autonomy, you also need to monitor what each agent can access. A digital security caretaker checks five things. These are credentials and secrets, agent permissions, file integrity, encrypted backups, and connected devices.</p>
+<p>It assesses the risk, automatically fixes only low-risk issues, asks a person to approve the rest, and leaves a report for auditing.</p>
+</div>
+<div class="bloco">
+<h3>Two limits of a vault</h3>
+<p>Written rules for your agents (in files like <code>CLAUDE.md</code> or <code>AGENTS.md</code>) guide their behavior. Isolating your projects from one another requires technical controls.</p>
+<p>An open vault is an open vault: once you mount your VeraCrypt volume (unlock it with your password), an authorized agent can read the files just as you can.</p>
+</div>
+</div>
+<p class="analogia"><b>Think of a building lobby.</b> The list at the front desk tells you who can go upstairs, but it doesn’t stop anyone. The turnstile controls who gets through.</p>
+<p class="sub">The more autonomy you give your agents, the more important it is to enforce your rules with technical controls that limit the resources, information, and credentials each agent can access.</p>
 </div></section>
 
 <section id="kit"><div class="wrap">

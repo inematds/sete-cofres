@@ -57,6 +57,45 @@ mais de 300 grupos criminosos, mais de 100 países (Departamento de Justiça); 2
 Fontes de cada fato: [FONTES.md](FONTES.md). Como cada um funciona, com o arquivo do código onde
 conferimos: [ANALISE.md](ANALISE.md).
 
+## Os 7 juntos: quatro camadas
+
+Nenhum cobre tudo. Cada projeto fecha uma porta de uma camada:
+
+| Camada | Projetos | O que cobre |
+|---|---|---|
+| Dados | VeraCrypt · OnionShare | o arquivo parado (o cofre) e o arquivo em trânsito (entrega direta, sem nuvem) |
+| Comunicação | Signal | a conversa e a chamada, cifradas de ponta a ponta |
+| Internet | Mullvad · Tor | quem enxerga por onde você navega |
+| Dispositivos | GrapheneOS · MVT | o celular que abre tudo isso; se ele for invadido, as outras camadas ficam expostas |
+
+**Se você roda servidores e agentes de IA, por onde começar:**
+
+| Prioridade | Projeto | Para quê |
+|---|---|---|
+| Alta | VeraCrypt | backups, código e propriedade intelectual cifrados, com a chave só com você |
+| Alta | MVT | procurar sinais de espionagem conhecida nos celulares que aprovam e controlam os seus sistemas |
+| Média | Signal | passar informação sensível (acessos, decisões) fora do e-mail e do chat comum |
+| Média | OnionShare | mandar arquivo confidencial sem passar por serviço de nuvem |
+| Média | GrapheneOS | um celular só para administrar a infraestrutura (exige Pixel compatível) |
+| Baixa | Mullvad | privacidade da conexão (serviço pago; não é anonimato) |
+| Baixa | Tor | navegação com mais privacidade (mais lenta; alguns sites recusam) |
+
+**Um zelador de segurança.** Quem dá autonomia a agentes de IA ganha uma tarefa nova: vigiar o que
+cada agente pode tocar. Um zelador de segurança digital faz essa ronda em cinco pontos (credenciais e
+segredos, permissões dos agentes, integridade dos arquivos, backups cifrados, dispositivos
+conectados), corrige sozinho só o que tem baixo risco, pede a validação de uma pessoa para o resto
+e deixa relatório para auditoria.
+
+**Dois avisos que o cofre não resolve:**
+
+- Regras escritas para os agentes (`CLAUDE.md`, `AGENTS.md`) orientam o comportamento, mas não isolam
+  tecnicamente um projeto do outro.
+- Cofre aberto é cofre aberto: com o volume VeraCrypt montado (aberto com a senha), um agente autorizado lê os arquivos
+  como você lê.
+
+Quanto mais autonomia você dá aos agentes, mais importa controlar na técnica, e não só na regra,
+quais recursos, informações e credenciais cada um acessa.
+
 ## O que rodamos e o que lemos
 
 - **Rodamos:** o kit abriu o cabeçalho de um volume VeraCrypt de teste público (do projeto hashcat,

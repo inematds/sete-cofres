@@ -176,6 +176,11 @@
   .questao:first-of-type{border-top:none;padding-top:0}
   .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
   .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .camadas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+  .camada-n{font:600 .78rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:6px}
+  .camadas-t{font-size:1.25rem;font-weight:800;margin:40px 0 4px}
+  @media (max-width:900px){.camadas{grid-template-columns:1fr 1fr}}
+  @media (max-width:480px){.camadas{grid-template-columns:1fr}}
   .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
   .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
   .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
@@ -348,7 +353,7 @@ pre.saida{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Secciones"><a href="#jeitos">Las 7</a><a href="#kit">El kit</a><a href="#importantes">Preguntas</a><a href="#comecar">Pregúntale a la IA</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">Las 7</a><a href="#camadas">Capas</a><a href="#kit">El kit</a><a href="#importantes">Preguntas</a><a href="#comecar">Pregúntale a la IA</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
 </div></div>
 
@@ -604,6 +609,49 @@ pre.saida{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--
 </tbody>
 </table>
 </div>
+</div></section>
+
+<section id="camadas"><div class="wrap">
+<p class="kicker">Los 7 juntos</p>
+<h2>Ninguno lo cubre todo: cuatro capas, siete piezas</h2>
+<p class="sub">Cada proyecto cierra una puerta en una de las capas. Juntos cubren todo el recorrido de tus datos, desde el archivo hasta el dispositivo con el que lo abres todo.</p>
+<div class="camadas">
+<div class="bloco"><p class="camada-n">Datos</p><h3>VeraCrypt · OnionShare</h3><p>El archivo guardado (la bóveda) y el archivo en tránsito (el envío directo, sin pasar por la nube).</p></div>
+<div class="bloco"><p class="camada-n">Comunicación</p><h3>Signal</h3><p>Las conversaciones y las llamadas, cifradas de extremo a extremo, con el mínimo de datos sobre quién habla con quién.</p></div>
+<div class="bloco"><p class="camada-n">Internet</p><h3>Mullvad · Tor</h3><p>Quién puede ver por dónde navegas: tu proveedor de internet, la red Wi-Fi del café y el sitio que visitas.</p></div>
+<div class="bloco"><p class="camada-n">Dispositivos</p><h3>GrapheneOS · MVT</h3><p>El celular con el que abres todo esto. Si alguien consigue controlar tu celular, las demás capas también quedan expuestas.</p></div>
+</div>
+
+<h3 class="camadas-t">Si administras servidores y usas agentes de IA: por dónde empezar</h3>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Prioridad</th><th>Proyecto</th><th>Para qué</th></tr></thead>
+<tbody>
+<tr><th>Alta</th><td>VeraCrypt</td><td>cifrar tus copias de seguridad, tu código y tu propiedad intelectual y guardar la clave solo para ti</td></tr>
+<tr><th>Alta</th><td>MVT</td><td>buscar señales de espionaje conocido en los celulares con los que autorizas accesos y controlas tus sistemas</td></tr>
+<tr><th>Media</th><td>Signal</td><td>compartir información sensible (accesos, decisiones) sin usar el correo ni el chat habitual</td></tr>
+<tr><th>Media</th><td>OnionShare</td><td>enviar archivos confidenciales sin pasar por un servicio en la nube</td></tr>
+<tr><th>Media</th><td>GrapheneOS</td><td>dedicar un celular exclusivamente a administrar tu infraestructura (requiere un Pixel compatible)</td></tr>
+<tr><th>Baja</th><td>Mullvad</td><td>darle más privacidad a tu conexión (servicio de pago que no te da anonimato)</td></tr>
+<tr><th>Baja</th><td>Tor</td><td>navegar con más privacidad (la navegación es más lenta y algunos sitios bloquean el acceso)</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="duas">
+<div class="bloco">
+<h3>Un guardián de seguridad</h3>
+<p>Si das autonomía a tus agentes de IA, tienes una tarea más: vigilar a qué puede acceder cada agente y qué puede modificar. Un guardián de seguridad digital revisa cinco puntos: las credenciales y los secretos, los permisos de los agentes, la integridad de los archivos, las copias de seguridad cifradas y los dispositivos conectados.</p>
+<p>Evalúa el riesgo, corrige por su cuenta solo lo que tiene bajo riesgo, pide a una persona que valide las demás correcciones y deja un informe para la auditoría.</p>
+</div>
+<div class="bloco">
+<h3>Dos advertencias que la bóveda no resuelve</h3>
+<p>Las reglas que escribes para tus agentes (por ejemplo, en un archivo <code>CLAUDE.md</code> o <code>AGENTS.md</code>) orientan su comportamiento, pero no crean una barrera técnica entre tus proyectos.</p>
+<p>Mientras la bóveda esté abierta, los archivos quedan accesibles: con el volumen de VeraCrypt montado (abierto con la contraseña), un agente con permiso puede leerlos igual que tú.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en la vida cotidiana:</b> una lista pegada en la entrada que dice quién puede subir no detiene a nadie. El torno de acceso es lo que impide el paso.</p>
+<p class="sub">Cuanta más autonomía das a tus agentes, más importante es usar controles técnicos, además de reglas escritas, para definir a qué recursos, información y credenciales puede acceder cada uno.</p>
 </div></section>
 
 <section id="kit"><div class="wrap">

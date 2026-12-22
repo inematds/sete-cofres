@@ -176,6 +176,11 @@
   .questao:first-of-type{border-top:none;padding-top:0}
   .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
   .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .camadas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+  .camada-n{font:600 .78rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:6px}
+  .camadas-t{font-size:1.25rem;font-weight:800;margin:40px 0 4px}
+  @media (max-width:900px){.camadas{grid-template-columns:1fr 1fr}}
+  @media (max-width:480px){.camadas{grid-template-columns:1fr}}
   .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
   .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
   .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
@@ -348,7 +353,7 @@ pre.saida{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">Os 7</a><a href="#kit">O kit</a><a href="#importantes">Questões</a><a href="#comecar">Pergunte à IA</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">Os 7</a><a href="#camadas">Camadas</a><a href="#kit">O kit</a><a href="#importantes">Questões</a><a href="#comecar">Pergunte à IA</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 
@@ -604,6 +609,49 @@ pre.saida{margin:10px 0 0;padding:12px 14px;border-radius:12px;background:var(--
 </tbody>
 </table>
 </div>
+</div></section>
+
+<section id="camadas"><div class="wrap">
+<p class="kicker">Os 7 juntos</p>
+<h2>Nenhum cobre tudo: quatro camadas, sete peças</h2>
+<p class="sub">Cada projeto fecha uma porta de uma camada. Juntos, eles cobrem o caminho dos seus dados, do arquivo ao aparelho que abre tudo.</p>
+<div class="camadas">
+<div class="bloco"><p class="camada-n">Dados</p><h3>VeraCrypt · OnionShare</h3><p>O arquivo parado (o cofre) e o arquivo em trânsito (a entrega direta, sem nuvem no meio).</p></div>
+<div class="bloco"><p class="camada-n">Comunicação</p><h3>Signal</h3><p>A conversa e a chamada, cifradas de ponta a ponta, com o mínimo de dados sobre quem fala com quem.</p></div>
+<div class="bloco"><p class="camada-n">Internet</p><h3>Mullvad · Tor</h3><p>Quem enxerga por onde você navega: o provedor, o Wi-Fi do café, o site do outro lado.</p></div>
+<div class="bloco"><p class="camada-n">Dispositivos</p><h3>GrapheneOS · MVT</h3><p>O celular que abre tudo isso. Se ele for invadido, as outras camadas ficam expostas.</p></div>
+</div>
+
+<h3 class="camadas-t">Se você roda servidores e agentes de IA: por onde começar</h3>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Prioridade</th><th>Projeto</th><th>Para quê</th></tr></thead>
+<tbody>
+<tr><th>Alta</th><td>VeraCrypt</td><td>backups, código e propriedade intelectual cifrados, com a chave só com você</td></tr>
+<tr><th>Alta</th><td>MVT</td><td>procurar sinais de espionagem conhecida nos celulares que aprovam e controlam os seus sistemas</td></tr>
+<tr><th>Média</th><td>Signal</td><td>passar informação sensível (acessos, decisões) fora do e-mail e do chat comum</td></tr>
+<tr><th>Média</th><td>OnionShare</td><td>mandar arquivo confidencial sem passar por serviço de nuvem</td></tr>
+<tr><th>Média</th><td>GrapheneOS</td><td>um celular só para administrar a infraestrutura (exige Pixel compatível)</td></tr>
+<tr><th>Baixa</th><td>Mullvad</td><td>privacidade da conexão (serviço pago; não é anonimato)</td></tr>
+<tr><th>Baixa</th><td>Tor</td><td>navegação com mais privacidade (mais lenta; alguns sites recusam)</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="duas">
+<div class="bloco">
+<h3>Um zelador de segurança</h3>
+<p>Quem dá autonomia a agentes de IA ganha uma tarefa nova: vigiar o que cada agente pode tocar. Um zelador de segurança digital faz essa ronda em cinco pontos: credenciais e segredos, permissões dos agentes, integridade dos arquivos, backups cifrados e dispositivos conectados.</p>
+<p>Ele analisa o risco, corrige sozinho só o que tem baixo risco, pede a validação de uma pessoa para o resto e deixa relatório para auditoria.</p>
+</div>
+<div class="bloco">
+<h3>Dois avisos que o cofre não resolve</h3>
+<p>Regras escritas para os agentes (como um <code>CLAUDE.md</code> ou um <code>AGENTS.md</code>) orientam o comportamento, mas não isolam tecnicamente um projeto do outro.</p>
+<p>Cofre aberto é cofre aberto: com o volume VeraCrypt montado (aberto com a senha), um agente autorizado lê os arquivos como você lê.</p>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a lista de quem pode subir, colada na portaria, não segura ninguém. Quem segura é a catraca.</p>
+<p class="sub">Quanto mais autonomia você dá aos agentes, mais importa controlar na técnica, e não só na regra, quais recursos, informações e credenciais cada um acessa.</p>
 </div></section>
 
 <section id="kit"><div class="wrap">

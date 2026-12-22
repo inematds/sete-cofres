@@ -64,6 +64,45 @@ abierto para quien quiera leerlo.
 Las fuentes de cada dato están en [FONTES.md](FONTES.md). En [ANALISE.md](ANALISE.md) explicamos
 cómo funciona cada proyecto e indicamos qué archivo del código consultamos para comprobarlo.
 
+## Los 7 juntos: cuatro capas
+
+Ningún proyecto lo cubre todo. Cada uno cierra una puerta en una de las capas:
+
+| Capa | Proyectos | Qué cubre |
+|---|---|---|
+| Datos | VeraCrypt · OnionShare | el archivo en reposo (la bóveda) y el archivo en tránsito (envío directo, sin pasar por la nube) |
+| Comunicación | Signal | los chats y las llamadas, con cifrado de extremo a extremo |
+| Internet | Mullvad · Tor | quién puede ver por dónde navegas |
+| Dispositivos | GrapheneOS · MVT | el celular desde el que accedes a todo esto; si queda comprometido, las demás capas también quedan expuestas |
+
+**Si gestionas servidores y agentes de IA, por dónde empezar:**
+
+| Prioridad | Proyecto | Para qué |
+|---|---|---|
+| Alta | VeraCrypt | cifrar tus copias de seguridad, tu código y tu propiedad intelectual con una clave que solo tú tienes |
+| Alta | MVT | buscar señales de espionaje conocido en los celulares que usas para autorizar accesos y controlar tus sistemas |
+| Media | Signal | compartir información sensible (accesos, decisiones) fuera del correo electrónico y del chat habitual |
+| Media | OnionShare | enviar archivos confidenciales sin pasar por un servicio en la nube |
+| Media | GrapheneOS | usar un celular dedicado a administrar la infraestructura (requiere un Pixel compatible) |
+| Baja | Mullvad | proteger la privacidad de tu conexión (servicio de pago; no te da anonimato) |
+| Baja | Tor | navegar con más privacidad (la navegación es más lenta y algunos sitios bloquean el acceso) |
+
+**Un guardián de seguridad.** Si das autonomía a tus agentes de IA, tienes una tarea nueva: vigilar a qué
+puede acceder cada agente. Un guardián de seguridad digital revisa cinco puntos (credenciales y
+secretos, permisos de los agentes, integridad de los archivos, copias de seguridad cifradas y dispositivos
+conectados), corrige por su cuenta solo lo que tiene bajo riesgo, pide la aprobación de una persona para el resto
+y deja un informe para la auditoría.
+
+**Dos advertencias sobre lo que la bóveda no resuelve:**
+
+- Las reglas escritas para los agentes (`CLAUDE.md`, `AGENTS.md`) orientan su comportamiento, pero no aíslan
+  técnicamente un proyecto de otro.
+- Una bóveda abierta sigue abierta: con el volumen de VeraCrypt montado (abierto con la contraseña), un agente autorizado puede leer los archivos
+  igual que tú.
+
+Cuanta más autonomía das a tus agentes, más importa aplicar controles técnicos, además de las reglas,
+para limitar los recursos, la información y las credenciales a los que accede cada uno.
+
 ## Lo que ejecutamos y lo que leímos
 
 - **Ejecutamos el kit.** El kit abrió el encabezado de un volumen público de prueba de VeraCrypt

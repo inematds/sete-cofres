@@ -62,6 +62,44 @@ operation could read the code. All 7 projects here make their code available for
 The sources for each claim are in [FONTES.md](FONTES.md). For how each project works and which
 source files we checked, see [ANALISE.md](ANALISE.md).
 
+## All 7 together: four layers
+
+No single project covers everything. Each one protects a different part of your setup:
+
+| Layer | Projects | What it covers |
+|---|---|---|
+| Data | VeraCrypt · OnionShare | your files at rest (the vault) and in transit (direct delivery without the cloud) |
+| Communication | Signal | your chats and calls, with end-to-end encryption |
+| Internet | Mullvad · Tor | who can see where you browse |
+| Devices | GrapheneOS · MVT | the phone you use to access all of this. If it’s compromised, the other layers are exposed too |
+
+**If you run servers and AI agents, here’s where to start:**
+
+| Priority | Project | What to use it for |
+|---|---|---|
+| High | VeraCrypt | encrypt your backups, code, and intellectual property, and keep the key to yourself |
+| High | MVT | look for signs of known spyware on the phones you use to approve access and control your systems |
+| Medium | Signal | share sensitive information (access details, decisions) outside email and regular chat |
+| Medium | OnionShare | send confidential files without going through a cloud service |
+| Medium | GrapheneOS | dedicate a phone to managing your infrastructure (requires a compatible Pixel) |
+| Low | Mullvad | improve your connection privacy (paid service; not anonymity) |
+| Low | Tor | browse with more privacy (slower, and some sites block access) |
+
+**A security caretaker.** When you give AI agents autonomy, you take on a new job: keeping track of
+what each agent can access. A digital security caretaker checks five areas (credentials and secrets,
+agent permissions, file integrity, encrypted backups, and connected devices), fixes only what it can
+fix on its own at low risk, asks for human approval for the rest, and leaves a report for auditing.
+
+**Two risks a vault can’t address:**
+
+- Written rules for agents (`CLAUDE.md`, `AGENTS.md`) guide their behavior but don’t provide
+  technical isolation between projects.
+- An open vault is an open vault: when the VeraCrypt volume is mounted (unlocked with your password), an authorized agent can read
+  the files just as you can.
+
+The more autonomy you give your agents, the more important it is to use technical controls alongside
+written rules to limit which resources, information, and credentials each agent can access.
+
 ## What we ran and what we read
 
 - **What we ran.** The kit opened the header of a public VeraCrypt test volume from the hashcat
