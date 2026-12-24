@@ -142,6 +142,28 @@ Raio-x de 20/12/2026 ([exemplos/raiox-7.txt](exemplos/raiox-7.txt)): VeraCrypt 1
 OnionShare 9, Signal 8, Tor 8, MVT 7. O GrapheneOS não entra: são cerca de 190 repositórios.
 A nota mede se dá para conferir, não se é seguro.
 
+## O que vem no kit
+
+Este kit serve para você escolher, entre 7 projetos abertos, por onde começar a fechar os seus dados, e conferir parte do que eles prometem no seu computador. Para isso, você recebe:
+
+**O que o programa faz**
+
+- **[Lista dos 7 projetos](kit/dados.py)**: mostra o que cada projeto protege, o limite dele e o que dá para entregar quando a polícia pede.
+- **[Escolha pela sua situação](kit/escolher.py)**: indica quais dos 7 servem para o seu caso, entre 7 situações prontas, e diz o primeiro passo.
+- **[Teste do ruído](kit/ruido.py)**: olha o começo de um arquivo e diz se ele revela o próprio tipo ou parece ruído, como um cofre cifrado.
+- **[Teste de senha do cofre](kit/vera.py)**: testa senhas num cofre VeraCrypt do tipo SHA-512 com AES e estima o tempo para testar todas as senhas.
+- **[Listas públicas de espião](kit/espiao.py)**: baixa e conta as listas que o MVT usa e procura esses nomes num texto seu. Não atesta celular limpo.
+- **[Raio-x do código](kit/conferivel.py)**: dá nota de 0 a 10 para o quanto dá para conferir um projeto já baixado. Não diz se ele é seguro.
+
+**O que vem junto**
+
+- **[Arquivos para treinar](exemplos)**: traz um cofre de teste público, notas fictícias e uma lista de apps para você experimentar o kit.
+- **[Resultados já rodados](exemplos/raiox-7.txt)**: mostra o raio-x de 6 dos 7 projetos, a contagem das listas de espião e um teste de senha.
+- **[Análise dos 7](ANALISE.md)**: explica como cada projeto funciona, com o limite dele e o que foi conferido no código.
+- **[Fontes dos fatos](FONTES.md)**: reúne os links de onde saíram os fatos e marca o que foi confirmado e o que não foi.
+- **[Playbook para montar o seu](PLAYBOOK.md)**: ensina a construir o kit do zero, passo a passo, com um pedido pronto para copiar na sua IA.
+- **[30 testes automáticos](tests/test_kit.py)**: confere se as funções do kit respondem como deveriam no seu computador.
+
 ## O processo, do início ao fim
 
 | # | Passo | Comando | Quem |

@@ -118,6 +118,28 @@ If your Windows laptop uses BitLocker, go to **aka.ms/myrecoverykey**, sign in, 
 Microsoft stores your recovery key. In January 2026, Forbes and TechCrunch reported that Microsoft
 handed over the keys for 3 laptops to the FBI in a case in Guam.
 
+## What’s in the kit
+
+This kit helps you choose, among 7 open-source projects, where to start locking down your data, and check some of what they promise on your computer. Here’s what you get:
+
+**What the program does**
+
+- **[List of the 7 projects](kit/dados.py)**: shows what each project protects, where its protection ends, and what can be handed over when police ask.
+- **[Choose by your situation](kit/escolher.py)**: tells you which of the 7 fit your case, from 7 ready-made situations, and gives you the first step.
+- **[Noise test](kit/ruido.py)**: looks at the start of a file and tells you whether it reveals its own type or looks like noise, like an encrypted vault.
+- **[Vault password test](kit/vera.py)**: tries passwords on a VeraCrypt vault that uses SHA-512 with AES and estimates how long it would take to try every password.
+- **[Public spyware lists](kit/espiao.py)**: downloads and counts the lists MVT uses and searches for those names in a text of yours. It doesn't prove a phone is clean.
+- **[Code X-ray](kit/conferivel.py)**: gives a score from 0 to 10 for how easy an already downloaded project is to verify. It doesn't say whether the project is secure.
+
+**What's included**
+
+- **[Practice files](exemplos)**: includes a public test vault, fictional notes, and a list of apps so you can try out the kit.
+- **[Results already run](exemplos/raiox-7.txt)**: shows the X-ray of 6 of the 7 projects, the count of the spyware lists, and a password test.
+- **[Analysis of the 7 (in Portuguese)](ANALISE.md)**: explains how each project works, with its limits and what was verified in the code.
+- **[Sources for the facts (in Portuguese)](FONTES.md)**: gathers the links the facts came from and marks what was confirmed and what wasn't.
+- **[Playbook to build your own (in Portuguese)](PLAYBOOK.md)**: teaches you to build the kit from scratch, step by step, with a ready-made prompt to copy into your AI.
+- **[30 automated tests](tests/test_kit.py)**: checks whether the kit's functions respond as they should on your computer.
+
 ## The kit (Python only, with no automatic installation or mounting)
 
 ```bash

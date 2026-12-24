@@ -149,6 +149,28 @@ La revisión del 20/12/2026 ([exemplos/raiox-7.txt](exemplos/raiox-7.txt)) dio e
 VeraCrypt 10, Mullvad 10, OnionShare 9, Signal 8, Tor 8 y MVT 7. GrapheneOS quedó fuera porque
 abarca unos 190 repositorios. La puntuación mide qué tan fácil es verificar el código.
 
+## Qué incluye el kit
+
+Este kit te ayuda a elegir, entre 7 proyectos de código abierto, por dónde empezar a proteger tus datos, y a comprobar en tu computadora parte de lo que prometen. Para eso, recibes lo siguiente:
+
+**Qué hace el programa**
+
+- **[Lista de los 7 proyectos](kit/dados.py)**: muestra qué protege cada proyecto, hasta dónde llega esa protección y qué se puede entregar cuando la policía lo pide.
+- **[Elección según tu situación](kit/escolher.py)**: indica cuáles de los 7 te sirven en tu caso, entre 7 situaciones ya preparadas, y te dice el primer paso.
+- **[Prueba del ruido](kit/ruido.py)**: revisa el comienzo de un archivo y te dice si revela su propio tipo o si parece ruido, como una bóveda cifrada.
+- **[Prueba de contraseña de la bóveda](kit/vera.py)**: prueba contraseñas en una bóveda de VeraCrypt del tipo SHA-512 con AES y estima el tiempo necesario para probar todas las contraseñas.
+- **[Listas públicas de software espía](kit/espiao.py)**: descarga y cuenta las listas que usa MVT y busca esos nombres en un texto tuyo. No garantiza que el celular esté limpio.
+- **[Radiografía del código](kit/conferivel.py)**: le da un puntaje de 0 a 10 a qué tanto se puede verificar un proyecto ya descargado. No dice si es seguro.
+
+**Qué viene incluido**
+
+- **[Archivos para practicar](exemplos)**: trae una bóveda de prueba pública, notas ficticias y una lista de aplicaciones para que pruebes el kit.
+- **[Resultados ya ejecutados](exemplos/raiox-7.txt)**: muestra la radiografía de 6 de los 7 proyectos, el conteo de las listas de software espía y una prueba de contraseña.
+- **[Análisis de los 7 (en portugués)](ANALISE.md)**: explica cómo funciona cada proyecto, con su límite y lo que se comprobó en el código.
+- **[Fuentes de los hechos (en portugués)](FONTES.md)**: reúne los enlaces de donde salieron los hechos y marca qué se confirmó y qué no.
+- **[Playbook para armar el tuyo (en portugués)](PLAYBOOK.md)**: enseña a construir el kit desde cero, paso a paso, con una solicitud lista para copiar en tu IA.
+- **[30 pruebas automáticas](tests/test_kit.py)**: comprueban si las funciones del kit responden como deberían en tu computadora.
+
 ## El proceso, de principio a fin
 
 | # | Paso | Comando | Quién |
