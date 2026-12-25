@@ -142,6 +142,14 @@ Raio-x de 20/12/2026 ([exemplos/raiox-7.txt](exemplos/raiox-7.txt)): VeraCrypt 1
 OnionShare 9, Signal 8, Tor 8, MVT 7. O GrapheneOS não entra: são cerca de 190 repositórios.
 A nota mede se dá para conferir, não se é seguro.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o kit não cobra por uso. A IA é opcional: ela usa o limite do plano que você já tem. Dos 7 projetos, o Mullvad VPN é um serviço pago e o GrapheneOS pede um celular Pixel compatível. Confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Se você colar o pedido do guia na sua IA, ela explica um projeto pelo código ou roda o kit por você. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Os 6 comandos do kit rodam no seu computador com Python 3, sem gastar IA: lista, escolher, ruido, vera, espiao e conferivel.
+- **🔌 Serviço externo:** O kit não usa API paga nem chave. Só o comando que baixa as listas públicas de espião acessa a internet, e é grátis.
+
 ## O que vem no kit
 
 Este kit serve para você escolher, entre 7 projetos abertos, por onde começar a fechar os seus dados, e conferir parte do que eles prometem no seu computador. Para isso, você recebe:

@@ -118,6 +118,14 @@ If your Windows laptop uses BitLocker, go to **aka.ms/myrecoverykey**, sign in, 
 Microsoft stores your recovery key. In January 2026, Forbes and TechCrunch reported that Microsoft
 handed over the keys for 3 laptops to the FBI in a case in Guam.
 
+## How much it costs
+
+The guide and the kit are free, and the kit doesn't charge for use. AI is optional: it uses the limit of the plan you already have. Of the 7 projects, Mullvad VPN is a paid service and GrapheneOS requires a compatible Pixel phone. Check the price on the official site.
+
+- **🧠 AI:** Optional. If you paste the guide's prompt into your AI, it explains a project based on its code or runs the kit for you. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The kit's 6 commands run on your computer with Python 3, without using any AI: lista, escolher, ruido, vera, espiao, and conferivel.
+- **🔌 External service:** The kit doesn't use a paid API or a key. Only the command that downloads the public spyware lists accesses the internet, and it's free.
+
 ## What’s in the kit
 
 This kit helps you choose, among 7 open-source projects, where to start locking down your data, and check some of what they promise on your computer. Here’s what you get:
